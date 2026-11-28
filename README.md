@@ -44,7 +44,7 @@ I've built collections systems for loan recovery, wallet/subscription infrastruc
 ## WakaTime Stats :chart_with_upwards_trend:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C529%20hrs%2044%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C531%20hrs%2041%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-11%20hrs%2026%20mins-blue?style=flat)
 
@@ -77,17 +77,17 @@ Sunday                   2 commits           ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   7 hrs 22 mins       ██████████████████████░░░   87.51 % 
-Markdown                 48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.63 % 
-Bash                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
-HTML                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
-Text                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+Python                   4 hrs 8 mins        ██████████████████████░░░   86.59 % 
+Markdown                 31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+HTML                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
+Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
+JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 🔥 Editors: 
-VS Code                  8 hrs 25 mins       █████████████████████████   100.00 % 
+VS Code                  4 hrs 47 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      8 hrs 25 mins       █████████████████████████   100.00 % 
+Mac                      4 hrs 47 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -108,5 +108,5 @@ JavaScript               1 repo              ███░░░░░░░░�
 
 
 
- Last Updated on 27/11/2026 14:55:04 UTC
+ Last Updated on 28/11/2026 14:03:42 UTC
 <!--END_SECTION:waka-->
