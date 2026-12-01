@@ -77,17 +77,17 @@ Sunday                   2 commits           ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   4 hrs 10 mins       ██████████████████████░░░   86.68 % 
-Markdown                 31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.03 % 
-HTML                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
-Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
+Python                   4 hrs 12 mins       ███████████████████████░░   91.81 % 
+Markdown                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+HTML                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
+Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
 JavaScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 49 mins       █████████████████████████   100.00 % 
+VS Code                  4 hrs 34 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      4 hrs 49 mins       █████████████████████████   100.00 % 
+Mac                      4 hrs 34 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -108,5 +108,5 @@ JavaScript               1 repo              ███░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 16:46:37 UTC
+ Last Updated on 01/12/2026 23:42:05 UTC
 <!--END_SECTION:waka-->
