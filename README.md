@@ -44,7 +44,7 @@ I've built collections systems for loan recovery, wallet/subscription infrastruc
 ## WakaTime Stats :chart_with_upwards_trend:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C535%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C536%20hrs%209%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-11%20hrs%2026%20mins-blue?style=flat)
 
@@ -77,23 +77,40 @@ Sunday                   2 commits           ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   3 hrs 40 mins       ████████████████████░░░░░   79.41 % 
-TypeScript               22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
-Todotxt                  14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
-Other                    13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
-Markdown                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
+Python                   3 hrs 47 mins       █████████████████░░░░░░░░   69.03 % 
+Markdown                 30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.19 % 
+TypeScript               25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
+Other                    14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
+Todotxt                  14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 38 mins       █████████████████████████   100.00 % 
+VS Code                  5 hrs 28 mins       █████████████████████████   99.84 % 
+Claude Code              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 
 💻 Operating System: 
-Mac                      4 hrs 38 mins       █████████████████████████   100.00 % 
+Mac                      5 hrs 29 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 2 mins (0.69%)
+
+✍️ 0 lines written by AI, 137 lines written by hand (0.0% AI-written)
+
+🔤 27,990 Input Tokens, 398 Output Tokens
+
+💵 $0.12 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 3 AI Prompts
+
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 196 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -108,5 +125,5 @@ JavaScript               1 repo              ███░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 16:33:01 UTC
+ Last Updated on 09/12/2026 18:49:04 UTC
 <!--END_SECTION:waka-->
